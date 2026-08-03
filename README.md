@@ -30,4 +30,4 @@ section.
 Python, Streamlit, Groq API (Llama 3.3 70B), pypdf, python-docx
 
 ## Demo
-[Watch the demo video]
+[Watch the demo video]https://github.com/yasminyasser2005-tech/meeting-notes-summarizer/raw/refs/heads/main/Screen%20Recording%202026-08-03%20150110.mp4
